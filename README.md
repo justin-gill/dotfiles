@@ -5,7 +5,7 @@ My Arch Linux setup, managed with [GNU Stow](https://www.gnu.org/software/stow/)
 
 * **Desktop:** [Hyprland](https://hypr.land/) with [Noctalia](https://docs.noctalia.dev/) for the bar, launcher, and lock screen
 * **Terminal:** [Ghostty](https://ghostty.org/) + tmux
-* **Editor:** Neovim 0.12, using the built-in `vim.pack`
+* **Editor:** Neovim 0.13, using the built-in `vim.pack`
 * **Shell:** bash
 * **Tools:** [mise](https://mise.jdx.dev/) for language runtimes and CLI tools
 
@@ -23,7 +23,7 @@ sudo pacman -S --needed - < $HOME/.dotfiles/pkglist.txt
 
 * Config Install
 ```
-mkdir -p $HOME/.local/bin $HOME/Pictures/{screenshots,wallpapers}
+mkdir -p $HOME/.config $HOME/.local/bin $HOME/Pictures/{screenshots,wallpapers}
 stow . --adopt
 git restore .
 ```

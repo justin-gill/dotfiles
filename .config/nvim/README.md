@@ -1,8 +1,8 @@
 # Neovim
-Config for Neovim 0.12, using the built-in `vim.pack` plugin manager and native LSP completion.
+Config for Neovim 0.13, using the built-in `vim.pack` plugin manager and native LSP completion.
 
 ## Requirements
-* Neovim 0.12+
+* Neovim 0.13+
 * `tree-sitter` CLI and a C compiler, for installing parsers
 * `ripgrep`, for Telescope
 * Node and Go, for some of the language servers Mason installs
@@ -24,8 +24,8 @@ after/lsp/<server>.lua # per-server overrides
 
 Add or remove a plugin in the `plugins` table in `init.lua`, then:
 ```
-:PackUpdate     " update all plugins (or :PackUpdate <name>)
-:PackClean      " delete plugins no longer in the list (restart first)
+:packupdate       " update all plugins (or :packupdate <name>)
+:packdel ++all    " delete plugins no longer in the list (restart first; adding ! deletes all plugins)
 ```
 
 ## Language servers
